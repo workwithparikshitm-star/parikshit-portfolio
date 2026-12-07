@@ -475,6 +475,10 @@
   .reveal { opacity:1; transform:none; transition:none; }
   .project-card.is-visible:hover { transform:none; }
 }
+  h1, h2, .display-copy {
+  -webkit-user-select:none; -moz-user-select:none; user-select:none;
+}
+.hero h1 .accent { color:#e11d2e; }
 </style>
 </head>
 <body>
@@ -499,7 +503,7 @@
   <div class="hero-top"><span>Creative Freelancer</span><span>Available for select projects</span></div>
   <div class="hero-main">
     <p class="eyebrow">PARIKSHIT MULIK</p>
-    <h1>I CREATE<br><em>ACROSS</em> VISUALS,<br><span>MOTION &amp; SOUND.</span></h1>
+    <h1>I CREATE<br><em>ACROSS</em> <span class="accent">VISUALS</span>,<br><span>MOTION &amp; <span class="accent">SOUND</span>.</span></h1>
     <div class="hero-aside"><p>Different mediums.<br>One creative mind.</p><p class="location">Mumbai, India <span class="live-dot"></span></p></div>
   </div>
   <div class="hero-bottom">
